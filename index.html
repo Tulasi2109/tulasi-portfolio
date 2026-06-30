@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tulasi Valluru | Data Science & Analytics Portfolio</title>
+    <meta name="description" content="Professional portfolio of Tulasi Valluru, a Data Science & Analytics professional with experience in Power BI, SQL, Python, and business intelligence dashboards.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="dark-theme">
+    <!-- Background Glow Effects -->
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+
+    <!-- Header Navigation -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <span class="logo-accent">&lt;</span>Tulasi.V<span class="logo-accent"> /&gt;</span>
+            </a>
+            <nav class="nav-links">
+                <a href="#about" class="nav-link active">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#dashboard" class="nav-link">Interactive Hub</a>
+                <a href="#education" class="nav-link">Education</a>
+                <a href="#contact" class="nav-link btn-contact">Contact</a>
+            </nav>
+            <div class="nav-actions">
+                <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle theme">
+                    <i data-lucide="sun" class="sun-icon"></i>
+                    <i data-lucide="moon" class="moon-icon"></i>
+                </button>
+                <button class="mobile-nav-toggle" aria-label="Toggle navigation menu">
+                    <i data-lucide="menu" class="menu-icon"></i>
+                    <i data-lucide="x" class="close-icon hidden"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Drawer Navigation -->
+    <div class="mobile-nav-menu">
+        <a href="#about" class="mobile-nav-link">About</a>
+        <a href="#skills" class="mobile-nav-link">Skills</a>
+        <a href="#experience" class="mobile-nav-link">Experience</a>
+        <a href="#projects" class="mobile-nav-link">Projects</a>
+        <a href="#dashboard" class="mobile-nav-link">Interactive Hub</a>
+        <a href="#education" class="mobile-nav-link">Education</a>
+        <a href="#contact" class="mobile-nav-link">Contact</a>
+    </div>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="badge-container">
+                        <span class="badge"><span class="badge-dot"></span> Available for Opportunities</span>
+                    </div>
+                    <h1 class="hero-title">
+                        Tulasi <span class="text-gradient">Valluru</span>
+                    </h1>
+                    <h2 class="hero-subtitle">Data Scientist & Business Intelligence Specialist</h2>
+                    <p class="hero-desc">
+                        Turning raw, complex datasets into decision-ready insights. Specializing in Power BI, SQL, and Python predictive modeling to drive cross-functional standardization and operational efficiency.
+                    </p>
+                    
+                    <!-- Contact Pills -->
+                    <div class="hero-contact-pills">
+                        <a href="mailto:tvalluru21@gmail.com" class="contact-pill">
+                            <i data-lucide="mail"></i> tvalluru21@gmail.com
+                        </a>
+                        <a href="tel:+15618751801" class="contact-pill">
+                            <i data-lucide="phone"></i> (561) 875-1801
+                        </a>
+                        <span class="contact-pill">
+                            <i data-lucide="map-pin"></i> Delray Beach, FL
+                        </span>
+                        <a href="https://linkedin.com/in/tulasi-valluru-b9554520b" target="_blank" rel="noopener noreferrer" class="contact-pill highlight">
+                            <i data-lucide="linkedin"></i> LinkedIn Profile
+                        </a>
+                    </div>
+
+                    <div class="hero-actions">
+                        <a href="#contact" class="btn btn-primary">Let's Connect <i data-lucide="arrow-right"></i></a>
+                        <a href="#projects" class="btn btn-outline">Explore Work</a>
+                    </div>
+                </div>
+
+                <!-- Stats Dashboard Display -->
+                <div class="hero-stats-panel glass-panel">
+                    <div class="panel-header">
+                        <div class="window-dots">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                        </div>
+                        <span class="panel-title">analytics_summary.json</span>
+                    </div>
+                    <div class="panel-body grid-stats">
+                        <div class="stat-card">
+                            <div class="stat-icon"><i data-lucide="graduation-cap"></i></div>
+                            <div class="stat-value">3.9 / 4.0</div>
+                            <div class="stat-label">FAU M.S. GPA</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon"><i data-lucide="database"></i></div>
+                            <div class="stat-value">2,000+</div>
+                            <div class="stat-label">Vendor Records Analyzed</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon"><i data-lucide="trending-up"></i></div>
+                            <div class="stat-value">30%</div>
+                            <div class="stat-label">Manual Reporting Reduced</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon"><i data-lucide="users"></i></div>
+                            <div class="stat-value">5,000+</div>
+                            <div class="stat-label">GA4 Users Monitored</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">About Me</span>
+                    <h2 class="section-title">Professional Summary</h2>
+                </div>
+                <div class="about-grid">
+                    <div class="about-card glass-panel text-content">
+                        <p class="lead-text">
+                            I am an analytical professional with hands-on experience building Power BI and Excel dashboards, writing SQL queries to extract and structure operational data, and turning raw datasets into decision-ready insights for leadership.
+                        </p>
+                        <p>
+                            My background combines enterprise operations analytics at <strong>Godrej Properties</strong> including vendor cost analysis, KPI scorecards, and cross-functional data standardization with a <strong>Data Science M.S. (GPA 3.9)</strong> and applied project work in predictive modeling and customer analytics.
+                        </p>
+                        <p>
+                            I am comfortable owning a reporting cadence end-to-end: building the data models, surfacing who is on or off target, and following through directly with stakeholders to drive performance accountability.
+                        </p>
+                    </div>
+                    <div class="focus-areas glass-panel">
+                        <h3 class="focus-title">Analytics Superpowers</h3>
+                        <div class="focus-item">
+                            <div class="focus-icon"><i data-lucide="bar-chart-3"></i></div>
+                            <div class="focus-text">
+                                <h4>End-to-End Reporting</h4>
+                                <p>Designing full-stack reports from schema definition in SQL to visual DAX measures in Power BI.</p>
+                            </div>
+                        </div>
+                        <div class="focus-item">
+                            <div class="focus-icon"><i data-lucide="git-branch"></i></div>
+                            <div class="focus-text">
+                                <h4>Process Standardization</h4>
+                                <p>Standardizing fragmented workflows to reduce redundant pipelines and automate reporting (up to 30%).</p>
+                            </div>
+                        </div>
+                        <div class="focus-item">
+                            <div class="focus-icon"><i data-lucide="messages-square"></i></div>
+                            <div class="focus-text">
+                                <h4>Stakeholder Alignment</h4>
+                                <p>Translating complex statistical models into actionable, business-focused recommendations for executives.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section bg-alt">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Expertise</span>
+                    <h2 class="section-title">Core Skills</h2>
+                </div>
+                <div class="skills-grid">
+                    <!-- BI & Reporting -->
+                    <div class="skill-category glass-panel">
+                        <div class="skill-cat-header">
+                            <i data-lucide="layout-dashboard" class="cat-icon"></i>
+                            <h3>Reporting & BI</h3>
+                        </div>
+                        <ul class="skill-list">
+                            <li><span class="skill-name">Power BI & DAX</span> <div class="skill-bar"><div class="skill-progress" style="width: 95%;"></div></div></li>
+                            <li><span class="skill-name">Excel Dashboarding</span> <div class="skill-bar"><div class="skill-progress" style="width: 90%;"></div></div></li>
+                            <li><span class="skill-name">Tableau</span> <div class="skill-bar"><div class="skill-progress" style="width: 80%;"></div></div></li>
+                            <li><span class="skill-name">KPI Scorecards</span> <div class="skill-bar"><div class="skill-progress" style="width: 95%;"></div></div></li>
+                        </ul>
+                    </div>
+
+                    <!-- Data & SQL -->
+                    <div class="skill-category glass-panel">
+                        <div class="skill-cat-header">
+                            <i data-lucide="database" class="cat-icon"></i>
+                            <h3>Data & SQL</h3>
+                        </div>
+                        <ul class="skill-list">
+                            <li><span class="skill-name">Oracle SQL / Advanced Querying</span> <div class="skill-bar"><div class="skill-progress" style="width: 90%;"></div></div></li>
+                            <li><span class="skill-name">Relational Data Modeling (3NF)</span> <div class="skill-bar"><div class="skill-progress" style="width: 85%;"></div></div></li>
+                            <li><span class="skill-name">Data Cleaning & ETL</span> <div class="skill-bar"><div class="skill-progress" style="width: 90%;"></div></div></li>
+                            <li><span class="skill-name">Schema Standardizations</span> <div class="skill-bar"><div class="skill-progress" style="width: 85%;"></div></div></li>
+                        </ul>
+                    </div>
+
+                    <!-- Analytics -->
+                    <div class="skill-category glass-panel">
+                        <div class="skill-cat-header">
+                            <i data-lucide="line-chart" class="cat-icon"></i>
+                            <h3>Analytics</h3>
+                        </div>
+                        <ul class="skill-list">
+                            <li><span class="skill-name">Predictive Modeling</span> <div class="skill-bar"><div class="skill-progress" style="width: 85%;"></div></div></li>
+                            <li><span class="skill-name">Statistical Analysis</span> <div class="skill-bar"><div class="skill-progress" style="width: 88%;"></div></div></li>
+                            <li><span class="skill-name">Forecasting & Trend Analysis</span> <div class="skill-bar"><div class="skill-progress" style="width: 85%;"></div></div></li>
+                            <li><span class="skill-name">Variance Tracking</span> <div class="skill-bar"><div class="skill-progress" style="width: 90%;"></div></div></li>
+                        </ul>
+                    </div>
+
+                    <!-- Programming & Tools -->
+                    <div class="skill-category glass-panel">
+                        <div class="skill-cat-header">
+                            <i data-lucide="terminal" class="cat-icon"></i>
+                            <h3>Programming & Git</h3>
+                        </div>
+                        <ul class="skill-list">
+                            <li><span class="skill-name">Python (Pandas / NumPy)</span> <div class="skill-bar"><div class="skill-progress" style="width: 88%;"></div></div></li>
+                            <li><span class="skill-name">Scikit-learn</span> <div class="skill-bar"><div class="skill-progress" style="width: 78%;"></div></div></li>
+                            <li><span class="skill-name">Jupyter & Git</span> <div class="skill-bar"><div class="skill-progress" style="width: 85%;"></div></div></li>
+                            <li><span class="skill-name">GA4 Tracking</span> <div class="skill-bar"><div class="skill-progress" style="width: 80%;"></div></div></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Career History</span>
+                    <h2 class="section-title">Professional Experience</h2>
+                </div>
+                
+                <div class="timeline">
+                    <!-- Experience Item 1 -->
+                    <div class="timeline-item glass-panel">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">Jan 2025 – May 2026</div>
+                        <div class="timeline-content">
+                            <div class="role-header">
+                                <div>
+                                    <h3 class="role-title">Web Analyst</h3>
+                                    <h4 class="company-name">Management Information Systems Association (MISA), FAU</h4>
+                                </div>
+                                <span class="role-location">Boca Raton, FL</span>
+                            </div>
+                            <ul class="role-bullets">
+                                <li>Own recurring dashboards and scorecards used for data-driven decision-making across MISA teams and leadership, independently identifying what matters most to surface each cycle.</li>
+                                <li>Analyze engagement data (5,000+ users) via GA4 to identify behavioral patterns and growth opportunities, translating findings into prioritized, decision-ready action items.</li>
+                                <li>Implemented analytics tracking frameworks that improved data accuracy, consistency, and reporting reliability across all digital channels.</li>
+                                <li>Recommend and execute engagement optimizations grounded in quantitative analysis, presenting results directly to leadership and stakeholders.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Experience Item 2 -->
+                    <div class="timeline-item glass-panel">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">Jul 2023 – Jul 2024</div>
+                        <div class="timeline-content">
+                            <div class="role-header">
+                                <div>
+                                    <h3 class="role-title">Senior Executive, Data & Operations Analytics</h3>
+                                    <h4 class="company-name">Godrej Properties Ltd.</h4>
+                                </div>
+                                <span class="role-location">Bangalore, India</span>
+                            </div>
+                            <ul class="role-bullets">
+                                <li>Built and maintained recurring KPI dashboards and scorecards in Power BI and Excel for procurement, finance, and operations leadership — directly comparable to running a weekly performance/stack-rank cadence.</li>
+                                <li>Analyzed 2,000+ vendor pricing and procurement records to identify cost inefficiencies, prioritizing findings into decision-ready analysis that informed sourcing and budget decisions.</li>
+                                <li>Built structured, analysis-ready datasets from fragmented raw operational data, reducing manual reporting effort by an estimated 30% and improving data consistency across business units.</li>
+                                <li>Partnered directly with cross-functional team leads to standardize data workflows and drive accountability against targets, eliminating redundant processes and improving data integrity organization-wide.</li>
+                                <li>Translated complex datasets into concise, non-technical recommendations for senior leadership, enabling faster decisions defending analysis when challenged.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Experience Item 3 -->
+                    <div class="timeline-item glass-panel">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">Feb 2023 – May 2023</div>
+                        <div class="timeline-content">
+                            <div class="role-header">
+                                <div>
+                                    <h3 class="role-title">Research Intern</h3>
+                                    <h4 class="company-name">University of Waikato</h4>
+                                </div>
+                                <span class="role-location">New Zealand (Remote)</span>
+                            </div>
+                            <ul class="role-bullets">
+                                <li>Conducted quantitative analysis on simulation datasets, applying statistical models to evaluate performance and improve prediction accuracy, then documented findings for research teams.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Experience Item 4 -->
+                    <div class="timeline-item glass-panel">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">Dec 2021 – Jan 2023</div>
+                        <div class="timeline-content">
+                            <div class="role-header">
+                                <div>
+                                    <h3 class="role-title">Research Assistant</h3>
+                                    <h4 class="company-name">SRM University</h4>
+                                </div>
+                                <span class="role-location">India</span>
+                            </div>
+                            <ul class="role-bullets">
+                                <li>Collected, cleaned, and structured field data to identify performance patterns across multiple sites, applying statistical methods to produce insights supporting planning decisions.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section bg-alt">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Case Studies</span>
+                    <h2 class="section-title">Key Projects</h2>
+                </div>
+
+                <!-- Project Filters -->
+                <div class="project-filters">
+                    <button class="filter-btn active" data-filter="all">All Projects</button>
+                    <button class="filter-btn" data-filter="bi">BI & SQL</button>
+                    <button class="filter-btn" data-filter="python">Python & ML</button>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <div class="project-card glass-panel" data-category="bi">
+                        <div class="project-tech-tags">
+                            <span class="tag">Power BI</span>
+                            <span class="tag">DAX</span>
+                            <span class="tag">Tableau</span>
+                            <span class="tag">Excel</span>
+                        </div>
+                        <h3 class="project-title">Academic KPI Dashboard & Performance Reporting Suite</h3>
+                        <p class="project-description">
+                            Built end-to-end Power BI dashboards from raw operational/sales datasets. Utilized advanced DAX measures (YoY growth, running totals, target-vs-actual variance) and interactive drill-down visuals for performance tracking. Designed parallel Tableau dashboards to compare visualization approaches and created target-vs-actual scorecards.
+                        </p>
+                        <div class="project-highlight">
+                            <i data-lucide="star"></i> Highlights over/under-performing segments to drive accountability conversations.
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-card glass-panel" data-category="python">
+                        <div class="project-tech-tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">SQL</span>
+                            <span class="tag">Scikit-learn</span>
+                            <span class="tag">Tableau</span>
+                        </div>
+                        <h3 class="project-title">Customer Analytics & Retention Intelligence System</h3>
+                        <p class="project-description">
+                            Analyzed 50,000+ customer records to uncover behavior patterns and revenue trends. Built retention prediction models that directly informed targeted strategy recommendations. Performed RFM segmentation and K-Means clustering to prioritize high-value customer groups.
+                        </p>
+                        <div class="project-highlight">
+                            <i data-lucide="check-circle-2"></i> Achieved <strong>76.9% prediction accuracy</strong> on retention models.
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="project-card glass-panel" data-category="bi">
+                        <div class="project-tech-tags">
+                            <span class="tag">Oracle SQL</span>
+                            <span class="tag">Excel</span>
+                            <span class="tag">ER Modeling</span>
+                        </div>
+                        <h3 class="project-title">SQL Data Modeling & Analysis</h3>
+                        <p class="project-description">
+                            Designed normalized relational databases (3NF) and wrote complex SQL joins, aggregations, and CTEs to extract business-ready insights and support strategic decision-making. Developed database architectures modeled around clean entity relationships.
+                        </p>
+                        <div class="project-highlight">
+                            <i data-lucide="database"></i> Normalized systems to 3NF ensuring maximum database integrity.
+                        </div>
+                    </div>
+
+                    <!-- Project 4 -->
+                    <div class="project-card glass-panel" data-category="python">
+                        <div class="project-tech-tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">Streamlit</span>
+                            <span class="tag">LLMs</span>
+                            <span class="tag">NLP</span>
+                        </div>
+                        <h3 class="project-title">ShopGenie-E: Multi-Agent GenAI Recommendation System</h3>
+                        <p class="project-description">
+                            Designed multi-agent pipelines integrating intent extraction, data retrieval, normalization, and scoring. Managed structured data workflows end-to-end and delivered recommendations through an interactive Streamlit interface.
+                        </p>
+                        <div class="project-highlight">
+                            <i data-lucide="cpu"></i> Integrated intent classification models with SQL retrieval chains.
+                        </div>
+                    </div>
+
+                    <!-- Project 5 -->
+                    <div class="project-card glass-panel" data-category="python">
+                        <div class="project-tech-tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">Pandas</span>
+                            <span class="tag">Scikit-learn</span>
+                        </div>
+                        <h3 class="project-title">Flight Price Prediction</h3>
+                        <p class="project-description">
+                            Analyzed 10,000+ pricing records to identify key drivers and demand patterns. Engineered features for business-focused forecasting models using regressors to project dynamic flight fare fluctuations.
+                        </p>
+                        <div class="project-highlight">
+                            <i data-lucide="line-chart"></i> Analyzed 10,000+ records to uncover seasonal pricing anomalies.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Analytics Hub (The wow-factor dashboard) -->
+        <section id="dashboard" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Interactive Hub</span>
+                    <h2 class="section-title">Live Resume-Dashboard Analytics</h2>
+                </div>
+                
+                <p class="dashboard-intro">
+                    Experience my data tracking capabilities live. Toggle between projects and datasets below to see how I translate raw operational inputs into functional, visual performance indicators.
+                </p>
+
+                <div class="interactive-dashboard glass-panel">
+                    <div class="dashboard-controls">
+                        <button class="db-control-btn active" data-dataset="misa">
+                            <i data-lucide="globe"></i> MISA Web Traffic (GA4)
+                        </button>
+                        <button class="db-control-btn" data-dataset="godrej">
+                            <i data-lucide="shopping-bag"></i> Godrej Procurement
+                        </button>
+                        <button class="db-control-btn" data-dataset="customer">
+                            <i data-lucide="users"></i> Customer Retention
+                        </button>
+                    </div>
+
+                    <div class="dashboard-display">
+                        <!-- Dashboard Metrics Panel -->
+                        <div class="db-kpis">
+                            <div class="kpi-box">
+                                <span class="kpi-label" id="kpi-1-label">Total Users Analyzed</span>
+                                <span class="kpi-num" id="kpi-1-val">5,000+</span>
+                                <span class="kpi-sub" id="kpi-1-sub">GA4 active users</span>
+                            </div>
+                            <div class="kpi-box">
+                                <span class="kpi-label" id="kpi-2-label">Tracking Framework</span>
+                                <span class="kpi-num" id="kpi-2-val">GA4 / GTM</span>
+                                <span class="kpi-sub" id="kpi-2-sub">Dynamic triggers</span>
+                            </div>
+                            <div class="kpi-box">
+                                <span class="kpi-label" id="kpi-3-label">Primary Impact</span>
+                                <span class="kpi-num" id="kpi-3-val">Data Accuracy</span>
+                                <span class="kpi-sub" id="kpi-3-sub">98% error reduction</span>
+                            </div>
+                        </div>
+
+                        <!-- Dashboard Charts Panel -->
+                        <div class="db-visualizer">
+                            <div class="chart-header-row">
+                                <h4 id="chart-title">Engagement Channel Performance</h4>
+                                <span class="chart-legend"><span class="legend-dot"></span> Metric Target</span>
+                            </div>
+                            <!-- Custom CSS-driven dynamic chart container -->
+                            <div class="chart-container" id="bar-chart-container">
+                                <!-- Bars will be injected dynamically via JS -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="section bg-alt">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Education</span>
+                    <h2 class="section-title">Academic Background</h2>
+                </div>
+                
+                <div class="education-grid">
+                    <!-- FAU -->
+                    <div class="edu-card glass-panel">
+                        <div class="edu-header">
+                            <div class="edu-icon"><i data-lucide="graduation-cap"></i></div>
+                            <span class="edu-gpa">GPA: 3.9/4.0</span>
+                        </div>
+                        <h3 class="edu-degree">M.S. Data Science & Analytics</h3>
+                        <h4 class="edu-school">Florida Atlantic University</h4>
+                        <div class="edu-meta">
+                            <span class="edu-date"><i data-lucide="calendar"></i> Aug 2024 – Aug 2026</span>
+                            <span class="edu-loc"><i data-lucide="map-pin"></i> Boca Raton, FL</span>
+                        </div>
+                        <p class="edu-notes">
+                            Focused on Big Data analytics, statistical computing, relational data modeling, business intelligence systems, and advanced machine learning modeling.
+                        </p>
+                    </div>
+
+                    <!-- SRM -->
+                    <div class="edu-card glass-panel">
+                        <div class="edu-header">
+                            <div class="edu-icon"><i data-lucide="graduation-cap"></i></div>
+                            <span class="edu-gpa">GPA: 8.6/10</span>
+                        </div>
+                        <h3 class="edu-degree">B.Tech. Civil Engineering</h3>
+                        <h4 class="edu-school">SRM University</h4>
+                        <div class="edu-meta">
+                            <span class="edu-date"><i data-lucide="calendar"></i> Jul 2019 – May 2023</span>
+                            <span class="edu-loc"><i data-lucide="map-pin"></i> India</span>
+                        </div>
+                        <p class="edu-notes">
+                            Developed strong quantitative analysis skills, including structural statistical modeling, project management analytics, and operations planning datasets.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Get In Touch</span>
+                    <h2 class="section-title">Start A Conversation</h2>
+                </div>
+
+                <div class="contact-grid">
+                    <!-- Contact Details Card -->
+                    <div class="contact-info-card glass-panel">
+                        <h3>Let's collaborate on data solutions</h3>
+                        <p class="contact-subtext">
+                            Whether you have an open analyst position, need help designing a dashboard, or want to discuss analytics strategies, feel free to reach out.
+                        </p>
+                        
+                        <div class="info-links">
+                            <div class="info-link-item">
+                                <div class="item-icon"><i data-lucide="mail"></i></div>
+                                <div>
+                                    <span class="item-label">Email</span>
+                                    <a href="mailto:tvalluru21@gmail.com" class="item-value">tvalluru21@gmail.com</a>
+                                </div>
+                            </div>
+                            <div class="info-link-item">
+                                <div class="item-icon"><i data-lucide="phone"></i></div>
+                                <div>
+                                    <span class="item-label">Phone</span>
+                                    <a href="tel:+15618751801" class="item-value">(561) 875-1801</a>
+                                </div>
+                            </div>
+                            <div class="info-link-item">
+                                <div class="item-icon"><i data-lucide="map-pin"></i></div>
+                                <div>
+                                    <span class="item-label">Location</span>
+                                    <span class="item-value">Delray Beach, FL</span>
+                                </div>
+                            </div>
+                            <div class="info-link-item">
+                                <div class="item-icon"><i data-lucide="linkedin"></i></div>
+                                <div>
+                                    <span class="item-label">LinkedIn</span>
+                                    <a href="https://linkedin.com/in/tulasi-valluru-b9554520b" target="_blank" rel="noopener noreferrer" class="item-value">linkedin.com/in/tulasi-valluru</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form Card -->
+                    <div class="contact-form-card glass-panel">
+                        <form id="contact-form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="form-name">Name</label>
+                                    <input type="text" id="form-name" placeholder="John Doe" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="form-email">Email</label>
+                                    <input type="email" id="form-email" placeholder="john@example.com" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="form-subject">Subject</label>
+                                <input type="text" id="form-subject" placeholder="Collaboration Opportunity" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="form-message">Message</label>
+                                <textarea id="form-message" rows="5" placeholder="Hi Tulasi, I came across your profile and..." required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-submit">
+                                Send Message <i data-lucide="send"></i>
+                            </button>
+                        </form>
+                        
+                        <!-- Contact Success Overlay -->
+                        <div id="contact-success" class="contact-success-overlay hidden">
+                            <div class="success-content">
+                                <i data-lucide="check-circle" class="success-icon"></i>
+                                <h3>Message Sent!</h3>
+                                <p>Thank you for reaching out. I'll get back to you as soon as possible.</p>
+                                <button id="success-close-btn" class="btn btn-outline">Send Another</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer-bar">
+        <div class="container footer-container">
+            <p>&copy; 2026 Tulasi Valluru. All rights reserved.</p>
+            <p class="footer-design">Designed & Built for Analytics Excellence</p>
+        </div>
+    </footer>
+
+    <!-- JS Logic -->
+    <script src="app.js"></script>
+</body>
+</html>
